@@ -20,7 +20,7 @@ Search for any city and explore its current weather conditions and a three-day f
 
 <div align="center">
 
-![Weather App Showcase](assets/images/weather-showcase.png)
+![weather showcase](assets/images/weather-showcase.png)
 
 </div>
 
