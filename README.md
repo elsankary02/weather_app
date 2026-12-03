@@ -20,8 +20,7 @@ Search for any city and explore its current weather conditions and a three-day f
 
 <div align="center">
 
-![Weather App Showcase](https://github.com/user-attachments/assets/b5c3dce0-a062-4c1a-b450-0482f4ac657e)
-
+![Weather App Showcase](assets/images/weather-showcase.png)
 </div>
 
 ## ✨ Features
